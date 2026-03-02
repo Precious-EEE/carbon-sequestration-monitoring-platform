@@ -1,0 +1,37 @@
+============================================================
+  CARBONIQ SITE ANALYSIS REPORT
+============================================================
+  Location:         64.00°, -19.00°
+  Climate Zone:     Polar
+  Land Cover:       Bare
+  Suitability Score:5.93 / 10.0
+  Best Method:      Direct Air Capture
+------------------------------------------------------------
+  SEQUESTRATION RATES (tCO₂e / ha / yr):
+    blue_carbon                3.26  █████████
+    direct_air_capture         3.01  █████████
+    soil_carbon                0.86  ██
+    wetland_restoration        0.77  ██
+    afforestation              0.43  █
+    biochar                    0.34  █
+------------------------------------------------------------
+  COST ESTIMATES (USD / tCO₂e):
+    afforestation             $  23.9
+    soil_carbon               $  36.1
+    wetland_restoration       $  16.1
+    blue_carbon               $  20.0
+    direct_air_capture        $ 419.0
+    biochar                   $ 105.1
+------------------------------------------------------------
+  TOP PREDICTIVE FEATURES (Permutation Importance):
+    • dist coast km
+    • rainfall mm
+    • climate zone enc
+    • restoration potential
+    • slope deg
+============================================================
+  METHODOLOGY
+  Model: RandomForest + GradientBoosting ensemble
+  CV:    5-fold spatial (Roberts et al. 2017)
+  Data:  ISRIC SoilGrids, ERA5, MODIS, USGS
+============================================================

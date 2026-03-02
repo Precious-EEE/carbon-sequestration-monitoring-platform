@@ -1,0 +1,37 @@
+============================================================
+  CARBONIQ SITE ANALYSIS REPORT
+============================================================
+  Location:         10.00°, 106.00°
+  Climate Zone:     Tropical
+  Land Cover:       Coastal
+  Suitability Score:10.00 / 10.0
+  Best Method:      Blue Carbon
+------------------------------------------------------------
+  SEQUESTRATION RATES (tCO₂e / ha / yr):
+    blue_carbon               10.61  ███████████████████████████████
+    wetland_restoration        4.49  █████████████
+    direct_air_capture         2.51  ███████
+    afforestation              2.00  █████
+    soil_carbon                1.12  ███
+    biochar                    1.12  ███
+------------------------------------------------------------
+  COST ESTIMATES (USD / tCO₂e):
+    afforestation             $  23.1
+    soil_carbon               $  34.7
+    wetland_restoration       $  17.4
+    blue_carbon               $  20.3
+    direct_air_capture        $ 431.6
+    biochar                   $ 107.1
+------------------------------------------------------------
+  TOP PREDICTIVE FEATURES (Permutation Importance):
+    • dist coast km
+    • rainfall mm
+    • climate zone enc
+    • restoration potential
+    • slope deg
+============================================================
+  METHODOLOGY
+  Model: RandomForest + GradientBoosting ensemble
+  CV:    5-fold spatial (Roberts et al. 2017)
+  Data:  ISRIC SoilGrids, ERA5, MODIS, USGS
+============================================================

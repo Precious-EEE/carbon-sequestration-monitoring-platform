@@ -1,0 +1,37 @@
+============================================================
+  CARBONIQ SITE ANALYSIS REPORT
+============================================================
+  Location:         0.50°, 25.20°
+  Climate Zone:     Tropical
+  Land Cover:       Degraded
+  Suitability Score:7.76 / 10.0
+  Best Method:      Wetland Restoration
+------------------------------------------------------------
+  SEQUESTRATION RATES (tCO₂e / ha / yr):
+    wetland_restoration        7.79  ███████████████████████
+    afforestation              5.73  █████████████████
+    blue_carbon                3.20  █████████
+    direct_air_capture         2.46  ███████
+    biochar                    1.82  █████
+    soil_carbon                0.81  ██
+------------------------------------------------------------
+  COST ESTIMATES (USD / tCO₂e):
+    afforestation             $  23.5
+    soil_carbon               $  34.7
+    wetland_restoration       $  16.1
+    blue_carbon               $  20.3
+    direct_air_capture        $ 424.5
+    biochar                   $ 105.1
+------------------------------------------------------------
+  TOP PREDICTIVE FEATURES (Permutation Importance):
+    • dist coast km
+    • rainfall mm
+    • climate zone enc
+    • restoration potential
+    • slope deg
+============================================================
+  METHODOLOGY
+  Model: RandomForest + GradientBoosting ensemble
+  CV:    5-fold spatial (Roberts et al. 2017)
+  Data:  ISRIC SoilGrids, ERA5, MODIS, USGS
+============================================================

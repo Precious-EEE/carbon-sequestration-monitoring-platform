@@ -1,0 +1,111 @@
+{
+  "pipeline_version": "1.0",
+  "n_training_sites": 4000,
+  "n_test_sites": 1000,
+  "n_features": 27,
+  "feature_names": [
+    "latitude",
+    "longitude",
+    "rainfall_mm",
+    "soc_pct",
+    "temp_c",
+    "ndvi",
+    "albedo",
+    "biomass_tha",
+    "restoration_potential",
+    "geology_score",
+    "seasonality",
+    "frost_days",
+    "dist_coast_km",
+    "slope_deg",
+    "pop_density",
+    "rainfall_x_soc",
+    "ndvi_x_restpot",
+    "temp_stress",
+    "coastal_ndvi",
+    "aridity_index",
+    "biomass_gap",
+    "frost_risk",
+    "slope_penalty",
+    "human_pressure",
+    "climate_zone_enc",
+    "land_cover_enc",
+    "geology_enc"
+  ],
+  "metrics": {
+    "seq_regressor": {
+      "r2": 0.92,
+      "rmse": 0.3867,
+      "mae": 0.2405,
+      "r2_afforestation": 0.8911,
+      "rmse_afforestation": 0.4598,
+      "r2_soil_carbon": 0.9119,
+      "rmse_soil_carbon": 0.2369,
+      "r2_wetland_restoration": 0.9322,
+      "rmse_wetland_restoration": 0.4656,
+      "r2_blue_carbon": 0.9328,
+      "rmse_blue_carbon": 0.5963,
+      "r2_direct_air_capture": 0.9657,
+      "rmse_direct_air_capture": 0.1704,
+      "r2_biochar": 0.8863,
+      "rmse_biochar": 0.1677
+    },
+    "suit_regressor": {
+      "r2": 0.9455,
+      "rmse": 0.4146,
+      "mae": 0.3137,
+      "cv_r2_mean": 0.9488,
+      "cv_r2_std": 0.0055,
+      "cv_rmse_mean": 0.4123,
+      "cv_rmse_std": 0.019
+    },
+    "classifier": {
+      "accuracy": 0.758,
+      "mean_confidence": 0.6281
+    },
+    "cost_estimator": {
+      "status": "fitted"
+    }
+  },
+  "cv_methodology": "5-fold spatial (Roberts et al. 2017)",
+  "data_sources": [
+    "ISRIC SoilGrids 2.0 (Poggio et al. 2021)",
+    "ERA5 Climate Reanalysis (Hersbach et al. 2020)",
+    "MODIS Land Cover MCD12Q1 (Friedl et al. 2010)",
+    "USGS NLCD Geological Survey",
+    "Global Carbon Project (Friedlingstein et al. 2022)",
+    "IPCC AR6 Ch.7 Land-Based Mitigation"
+  ],
+  "demo_results": [
+    {
+      "site": "Congo Basin, DRC",
+      "score": 7.76,
+      "best_method": "wetland_restoration",
+      "confidence": 0.816
+    },
+    {
+      "site": "Scottish Peatlands",
+      "score": 3.86,
+      "best_method": "wetland_restoration",
+      "confidence": 0.551
+    },
+    {
+      "site": "Mekong Delta Mangroves",
+      "score": 10.0,
+      "best_method": "blue_carbon",
+      "confidence": 0.773
+    },
+    {
+      "site": "Saskatchewan Cropland",
+      "score": 3.13,
+      "best_method": "soil_carbon",
+      "confidence": 0.405
+    },
+    {
+      "site": "Iceland DAC Site",
+      "score": 5.93,
+      "best_method": "direct_air_capture",
+      "confidence": 0.313
+    }
+  ]
+}
